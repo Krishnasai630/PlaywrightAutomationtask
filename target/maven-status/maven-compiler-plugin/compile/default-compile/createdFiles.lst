@@ -1,0 +1,8 @@
+com\playwright\BaseSetup.class
+pages\LoginPage.class
+pages\MainPageActions.class
+com\playwright\DynamicTestNGRunner.class
+pages\HomePage.class
+pages\OtherTabPage.class
+com\playwright\App.class
+com\playwright\utils\ScreenshotUtil.class
